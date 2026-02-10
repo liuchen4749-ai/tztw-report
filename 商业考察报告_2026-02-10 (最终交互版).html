@@ -1,0 +1,1787 @@
+<html lang="zh-CN"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ1OTQzZDdlNWZhYTIxZjcyOTJjMzI3MGY3ZDBjNWJmNDE5MjJmOTciLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTgwNjk5MzE4NDIwNzg2Nzk4OSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzA3M2VmYzVhNjY3MzNkNTlf5ZWG5Lia6ICD5a-f6LCD56CU5oql5ZGKX1Y0Ml9BdWRpb0ZpeC5odG1sLTgwMSJ9LCJleHAiOjE3NzA3MzQ1MDEsImlhdCI6MTc3MDczMDkwMSwiYWxnIjoiUlMyNTYifQ.eiwmjDaYU_8oRD1XqKUJbN8mh7lMnyM2X_3U2KEGIcRiTQiRs4MvWARxHv_XoHPKCeOi4lAxMFYE48qEFGYyW-OE5jd7PPp6PU1Ribj5ZUTNT8HsdEZlVgLQzuh3wh-ECpaPmXb7OKzIgUOYIqM_Z0WMfSXG23FmkYWA83nMXYt4g--CYepYMWnRrIHj5Xtb6Lc1S5Nd5nEUtzrDFZu_G-KaRLI7SJPkKB1I7sV56ct_-5F8l6bCGlm-oJdFMkyNUPFxUPxaolIikJ9x6n0jtjcmSb9xYC8S6YLSLfAd9TB9o6yocuqaEivf6jUVOfF8kXJZMhgUwBcphoTk2UAe5w","c_073efc5a66733d59_商业考察调研报告_V42_AudioFix.html-801")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TZTW考察管理系统 - V42</title>
+    <!-- 地图库 -->
+    <link rel="stylesheet" href="https://lib.baomitu.com/leaflet/1.9.4/leaflet.css">
+    <script src="https://lib.baomitu.com/leaflet/1.9.4/leaflet.js"></script>
+    <!-- 拖拽排序库 -->
+    <script src="https://lib.baomitu.com/Sortable/1.15.0/Sortable.min.js"></script>
+    <!-- PDF生成库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" crossorigin="anonymous"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --danger-color: #e74c3c;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --text-color: #333;
+            --bg-color: #f8f9fa;
+            --label-bg: rgba(0, 0, 0, 0.8);
+            --resizer-size: 10px;
+        }
+        body, html { margin: 0; padding: 0; height: 100%; font-family: "Microsoft YaHei", sans-serif; overflow: hidden; }
+        
+        /* 加载遮罩 */
+        #loadingOverlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255,255,255,0.8); z-index: 9999; justify-content: center; align-items: center; flex-direction: column;
+        }
+        .spinner { border: 4px solid #f3f3f3; border-top: 4px solid var(--accent-color); border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin-bottom: 10px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        .container { display: flex; height: 100vh; width: 100vw; }
+        
+        /* --- 电脑端布局 (默认) --- */
+        .sidebar {
+            width: 33.3333%; 
+            min-width: 250px;
+            max-width: 60%;
+            background: white;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            border-right: 1px solid #ddd;
+        }
+
+        .resizer {
+            background-color: #f1f1f1;
+            border-left: 1px solid #ddd;
+            border-right: 1px solid #ddd;
+            width: var(--resizer-size);
+            cursor: col-resize;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1001;
+            transition: background 0.2s;
+        }
+        .resizer:hover, .resizer.active { background-color: #e0e0e0; }
+        .resizer::after { content: "||"; color: #999; font-size: 10px; letter-spacing: 1px; }
+
+        #map { flex: 1; position: relative; min-width: 30%; -webkit-user-select: none; user-select: none; }
+        
+        .sidebar-header {
+            padding: 15px; background: var(--primary-color); color: white;
+            display: flex; flex-direction: column; gap: 10px; flex-shrink: 0;
+        }
+        .header-title-row { display: flex; justify-content: space-between; align-items: center; }
+        .sidebar-header h2 { margin: 0; font-size: 18px; }
+        
+        .header-actions { display: flex; gap: 8px; }
+        
+        /* 下拉菜单 */
+        .dropdown { position: relative; flex: 1; }
+        .btn-dropdown {
+            width: 100%; border: none; padding: 8px 12px; border-radius: 4px; cursor: pointer; 
+            font-size: 13px; font-weight: bold; display: flex; align-items: center; 
+            justify-content: center; gap: 5px; color: white; background: var(--success-color);
+        }
+        .dropdown-content {
+            display: none; position: absolute; background-color: #fff; min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1001; border-radius: 4px;
+            margin-top: 5px; overflow: hidden;
+        }
+        .dropdown-content button {
+            color: #333; padding: 12px 16px; text-decoration: none; display: block;
+            width: 100%; border: none; background: none; text-align: left; cursor: pointer;
+            font-size: 13px;
+        }
+        .dropdown-content button:hover { background-color: #f1f1f1; }
+        .dropdown:hover .dropdown-content { display: block; }
+        
+        .btn-load-file { background: var(--warning-color); border-radius: 4px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 8px 12px; font-size: 13px; font-weight: bold; color: white; flex: 1; cursor: pointer; }
+        #fileInput { position: absolute; top: 0; right: 0; min-width: 100%; min-height: 100%; opacity: 0; cursor: pointer; display: block; }
+
+        .btn-add-city { background: #8e44ad; border: none; padding: 8px; border-radius: 4px; color: white; font-weight: bold; cursor: pointer; margin-top: 5px; font-size: 13px; }
+        
+        .sidebar-content { flex: 1; overflow-y: auto; background: var(--bg-color); scroll-behavior: smooth; }
+        .city-group { background: white; margin-bottom: 10px; border-bottom: 1px solid #eee; }
+        .city-header {
+            padding: 12px 15px; font-weight: bold; color: var(--primary-color);
+            background: #fff; display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid #f0f0f0; position: sticky; top: 0; z-index: 10;
+            cursor: pointer;
+        }
+        
+        .project-row {
+            display: flex; align-items: center; border-bottom: 1px solid #f5f5f5; 
+            background: white; padding: 10px; user-select: none;
+            transition: background 0.3s;
+        }
+        .project-row:hover { background: #f8f9fa; }
+        .project-row.active { background: #e1f0fa; border-right: 4px solid var(--accent-color); }
+        .project-row.highlight-flash { animation: flashHighlight 1.5s ease-out; }
+
+        @keyframes flashHighlight {
+            0% { background-color: #f1c40f; }
+            100% { background-color: #e1f0fa; }
+        }
+        
+        .drag-handle { cursor: grab; color: #bbb; padding: 5px; font-size: 16px; margin-right: 5px; }
+        .project-index { 
+            background: #eee; color: #555; font-size: 11px; width: 22px; height: 22px; 
+            display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-right: 10px; flex-shrink: 0;
+        }
+        .project-name-area { flex: 1; cursor: pointer; font-size: 14px; color: #333; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .project-actions { display: flex; gap: 5px; }
+        .action-btn { border: 1px solid #ddd; background: white; width: 26px; height: 26px; border-radius: 4px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 12px; }
+
+        .search-box {
+            position: absolute; top: 10px; left: 60px; z-index: 1000;
+            background: white; padding: 5px; border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); display: flex; gap: 5px;
+        }
+        .search-box input { border: 1px solid #ccc; padding: 5px; width: 200px; border-radius: 4px; }
+        .search-box button { background: var(--primary-color); color: white; border: none; padding: 5px 12px; border-radius: 4px; cursor: pointer; }
+
+        /* Navigation Dropdown */
+        .nav-wrapper { position: relative; flex: 1; }
+        .nav-options {
+            display: none; position: absolute; bottom: 100%; left: 0; width: 100%;
+            background: white; box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            border-radius: 4px; z-index: 9999; flex-direction: column;
+            margin-bottom: 5px; overflow: hidden;
+        }
+        .nav-options a { display: block; padding: 8px 10px; text-decoration: none; color: #333; font-size: 12px; border-bottom: 1px solid #eee; text-align: center; }
+        .nav-options a:hover { background-color: #f0f0f0; }
+        .nav-options a:last-child { border-bottom: none; }
+        
+        /* Modal */
+        .modal {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; justify-content: center; align-items: center;
+        }
+        .modal-content {
+            background: white; width: 500px; max-width: 95%; height: 85vh;
+            border-radius: 20px; display: flex; flex-direction: column; overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3); border: 5px solid #333;
+        }
+        .modal-header { 
+            padding: 15px 20px; background: #f8f9fa; color: #333; border-bottom: 1px solid #eee;
+            font-weight: bold; display: flex; justify-content: space-between; align-items: center; 
+        }
+        .auto-save-hint { font-size: 12px; color: #27ae60; font-weight: normal; margin-right: 10px; display: none; }
+        .modal-body { flex: 1; padding: 0; overflow-y: auto; background: #f0f2f5; display: flex; flex-direction: column; }
+        .section-title { padding: 15px; font-weight: bold; color: #555; font-size: 14px; background: #fff; border-bottom: 1px solid #eee; margin-top: 10px; }
+        
+        .gallery-container { background: white; padding: 10px; max-height: 650px; overflow-y: auto; }
+        .gallery-list { display: flex; flex-direction: column; gap: 15px; padding-bottom: 10px; }
+
+        .image-entry {
+            display: flex; flex-direction: column; gap: 8px;
+            border: 1px solid #eee; border-radius: 8px; padding: 10px;
+            background: #fff; position: relative; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .image-entry .img-wrap {
+            width: 100%; height: 200px; border-radius: 6px; overflow: hidden;
+            display: flex; justify-content: center; align-items: center; background: #f8f8f8; cursor: zoom-in;
+        }
+        .image-entry img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+        .image-entry textarea {
+            width: 100%; height: 50px; border: 1px solid #eee; border-radius: 4px;
+            padding: 8px; font-size: 13px; box-sizing: border-box; resize: none; background: #fafafa;
+        }
+        .image-entry .btn-remove-photo {
+            position: absolute; top: 5px; right: 5px; background: rgba(0,0,0,0.5);
+            color: white; border: none; border-radius: 50%; width: 24px; height: 24px;
+            cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 5;
+        }
+
+        /* 录音控件样式 */
+        .audio-section {
+            display: flex; flex-direction: column; gap: 5px; margin-top: 5px;
+            background: #f1f5f9; padding: 8px; border-radius: 6px;
+        }
+        .audio-recorder { display: flex; align-items: center; gap: 10px; }
+        .btn-record {
+            background: white; border: 1px solid #ddd; color: #2c3e50;
+            width: 100%; height: 40px; border-radius: 8px; cursor: pointer;
+            display: flex; align-items: center; justify-content: center; gap: 8px;
+            font-size: 14px; font-weight: bold; transition: all 0.2s; box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            user-select: none;
+        }
+        .btn-record:active { transform: scale(0.98); }
+        .btn-record.recording {
+            background: #e74c3c; color: white; border-color: #c0392b;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.7; } 100% { opacity: 1; } }
+        
+        .audio-list { display: flex; flex-direction: column; gap: 8px; margin-top: 5px; }
+        .audio-item { display: flex; align-items: center; gap: 5px; background: white; border-radius: 30px; padding: 2px 8px 2px 2px; border: 1px solid #eee; }
+        .audio-player { flex: 1; height: 32px; }
+        .btn-delete-audio {
+            color: #e74c3c; background: none; border: none; font-size: 14px; cursor: pointer; padding: 5px 8px;
+        }
+
+        .add-image-card {
+            border: 2px dashed #ccc; border-radius: 8px; background: #fafafa; height: 100px;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            cursor: pointer; transition: all 0.2s; color: #888;
+        }
+        .add-image-card:hover { border-color: var(--accent-color); color: var(--accent-color); background: #f0f8ff; }
+        .add-image-icon { font-size: 30px; margin-bottom: 5px; }
+        .add-image-text { font-size: 13px; }
+
+        .upload-btns { display: flex; gap: 10px; margin-top: 10px; }
+        .btn-upload {
+            flex: 1; padding: 12px; border-radius: 8px; border: 1px solid #e1e4e8;
+            background: #f8f9fa; color: #333; font-weight: 600; font-size: 14px;
+            cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 5px;
+            transition: all 0.2s;
+        }
+        
+        .img-upload-trigger-hidden { display: none; }
+        .note-container { padding: 10px; background: white; margin-bottom: 20px; }
+        textarea.main-note { width: 100%; height: 150px; padding: 12px; border: none; resize: none; box-sizing: border-box; font-family: inherit; font-size: 15px; line-height: 1.6; outline: none; }
+
+        .map-label {
+            background: var(--label-bg); border: none; box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            font-size: 12px; font-weight: 500; color: white; border-radius: 4px; padding: 4px 8px; white-space: nowrap;
+        }
+        .map-label::before { content: ''; position: absolute; left: -5px; top: 50%; margin-top: -5px; border-width: 5px 5px 5px 0; border-color: transparent var(--label-bg) transparent transparent; border-style: solid; }
+
+        /* 激活标记样式 */
+        .leaflet-marker-icon { transition: transform 0.2s; }
+        .leaflet-marker-icon.active-marker {
+            filter: hue-rotate(150deg) brightness(1.2); 
+            z-index: 9999 !important;
+            transform: scale(1.2);
+        }
+
+        #compressAskModal, #sourceAskModal { align-items: center; justify-content: center; }
+        
+        /* 弹窗关闭按钮 (X) */
+        .modal-close-btn {
+            position: absolute; top: 10px; right: 10px; 
+            font-size: 20px; color: #999; cursor: pointer;
+            width: 30px; height: 30px; display: flex; align-items: center; justify-content: center;
+            border-radius: 50%; background: #f0f0f0; z-index: 20;
+        }
+        .modal-close-btn:hover { background: #e0e0e0; color: #333; }
+
+        #lightbox { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.95); z-index: 4000; justify-content: center; align-items: center; overflow: hidden; touch-action: none; }
+        #lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; transform-origin: center center; will-change: transform; }
+        #lightbox-close { position: absolute; top: 20px; right: 20px; background: rgba(0,0,0,0.5); color: white; border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 24px; cursor: pointer; z-index: 4001; display: flex; align-items: center; justify-content: center; }
+
+        /* --- 手机端响应式布局 --- */
+        @media (max-width: 768px) {
+            .container { flex-direction: column-reverse; }
+            .sidebar { 
+                width: 100%; min-width: 100%; max-width: 100%;
+                height: 60%; min-height: 20%; max-height: 80%;
+                flex: none; border-right: none; border-top: 1px solid #ddd;
+            }
+            .resizer {
+                width: 100%; height: var(--resizer-size);
+                cursor: row-resize; border-left: none; border-right: none;
+                border-top: 1px solid #ddd; border-bottom: 1px solid #ddd;
+            }
+            .resizer::after { transform: rotate(90deg); display: block; }
+            #map { width: 100%; flex: 1; }
+            .modal-content { width: 100%; height: 100%; border: none; border-radius: 0; }
+        }
+    </style>
+</head>
+<body class="">
+
+<!-- 加载遮罩 -->
+<div id="loadingOverlay">
+    <div class="spinner"></div>
+    <div style="color:#555; font-weight:bold;" id="loadingText">处理中...</div>
+</div>
+
+<div class="container">
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="header-title-row">
+                <h2>TZTW考察管理系统</h2>
+            </div>
+            <div class="header-actions">
+                <div class="dropdown">
+                    <button class="btn-dropdown">💾 导出存档 ▾</button>
+                    <div class="dropdown-content">
+                        <button onclick="exportJSON()">💾 导出 JSON (数据)</button>
+                        <button onclick="exportHTML()">🌐 导出 HTML (报告)</button>
+                        <button onclick="exportPDF()">📄 导出 PDF (文档)</button>
+                    </div>
+                </div>
+                <div class="btn-load-file">
+                    📂 读取
+                    <input type="file" id="fileInput" accept=".json" onchange="importData(this)">
+                </div>
+            </div>
+            <button class="btn-add-city" onclick="addCity()">🏙️ 新增城市</button>
+        </div>
+        <div class="sidebar-content" id="listContainer"><div class="city-group"><div class="city-header"><span>🏙️ 成都 (16)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-成都-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">成都文殊坊</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">成都太古里 &amp; 博舍</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-2" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">3</span><span class="project-name-area">成都宽窄巷子</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-3" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">4</span><span class="project-name-area">成都锦里古街</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-4" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">5</span><span class="project-name-area">成都万科天荟+东郊记忆</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-5" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">6</span><span class="project-name-area">成都铁像寺水街 (一二期)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-6" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">7</span><span class="project-name-area">成都禅驿·嘉定院子 (乐山大佛)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-7" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">8</span><span class="project-name-area">成都院子</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-8" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">9</span><span class="project-name-area">绿城凤起朝鸣 (金沙)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-9" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">10</span><span class="project-name-area">德商锦江天玺 (三圣乡)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-10" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">11</span><span class="project-name-area">新希望锦麟府 (三圣乡)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-11" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">12</span><span class="project-name-area">锦江大院 (三圣乡)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-12" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">13</span><span class="project-name-area">首开金地鹭鸣北湖 (成华)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-13" class="project-row active"><span class="drag-handle">⋮⋮</span><span class="project-index">14</span><span class="project-name-area">麓府大院 (天府新区)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-14" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">15</span><span class="project-name-area">多利桃花源 (郫都红光)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-成都-15" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">16</span><span class="project-name-area">桃李春风 (都江堰柳街)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 杭州 (19)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-杭州-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">杭州吉祥里 (祥符老街)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">杭州小河直街</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-2" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">3</span><span class="project-name-area">杭州大兜路</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-3" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">4</span><span class="project-name-area">杭州中国丝绸城</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-4" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">5</span><span class="project-name-area">杭州清河坊</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-5" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">6</span><span class="project-name-area">杭州玉鸟集</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-6" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">7</span><span class="project-name-area">杭州秦望水街</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-7" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">8</span><span class="project-name-area">杭州木守西溪</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-8" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">9</span><span class="project-name-area">杭州湘湖逍遥庄园</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-9" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">10</span><span class="project-name-area">杭州1977民宿 (建德)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-10" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">11</span><span class="project-name-area">杭州江南里</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-11" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">12</span><span class="project-name-area">融创杭州湾壹号 (钱塘)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-12" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">13</span><span class="project-name-area">杭州蓝绿双城湖印宸山 (临安)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-13" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">14</span><span class="project-name-area">杭州保亿湖风雅园</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-14" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">15</span><span class="project-name-area">世茂国风大境</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-15" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">16</span><span class="project-name-area">杭州-玺园·长流</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-16" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">17</span><span class="project-name-area">杭州-中天·璟樾青岚府</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-17" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">18</span><span class="project-name-area">杭州绿城桃李春风 (临安)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-杭州-18" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">19</span><span class="project-name-area">杭房·首望澜翠府 (富阳)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 上海 (8)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-上海-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">上海张园</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">上海EKA·天物</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-2" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">3</span><span class="project-name-area">上海-蟠龙天地</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-3" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">4</span><span class="project-name-area">上海-万科龙华会</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-4" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">5</span><span class="project-name-area">上生·新所</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-5" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">6</span><span class="project-name-area">上海鸿寿坊</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-6" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">7</span><span class="project-name-area">上海西岸梦中心</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-上海-7" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">8</span><span class="project-name-area">嘉北五个院子</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 苏州 (5)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-苏州-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">苏州仁恒仓街</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-苏州-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">李公堤文创街区</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-苏州-2" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">3</span><span class="project-name-area">昆山大渔湾</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-苏州-3" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">4</span><span class="project-name-area">苏州有熊酒店</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-苏州-4" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">5</span><span class="project-name-area">苏州湾绿城·桃源里</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 常州 (2)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-常州-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">常青里文化街区</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-常州-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">青果巷历史文化街区</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 大同 (5)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-大同-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">东南邑·和阳里 &amp; 念夏艺术中心</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-大同-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">大同古城户部角</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-大同-2" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">3</span><span class="project-name-area">既下山 (大同)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-大同-3" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">4</span><span class="project-name-area">江鸿铂蓝五龙巷</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-大同-4" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">5</span><span class="project-name-area">凤台晓月壹号院</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 宁波 (2)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-宁波-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">宁波湾君澜理酒店</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-宁波-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">宁波 桃李春风</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 安吉 (2)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-安吉-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">绿城·安吉桃花源</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div><div id="row-安吉-1" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">2</span><span class="project-name-area">安吉悦榕庄</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 阜阳 (1)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-阜阳-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">阜阳罍街 (双清湾)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 郑州 (1)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-郑州-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">郑州-亳都新巷</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div><div class="city-group"><div class="city-header"><span>🏙️ 济南 (1)</span><div><button class="action-btn" style="background: rgb(52, 152, 219); color: white; border: none; margin-right: 5px;">+</button><button class="action-btn" style="background: rgb(153, 153, 153); color: white; border: none;">🗑️</button></div></div><div class="project-list"><div id="row-济南-0" class="project-row"><span class="drag-handle">⋮⋮</span><span class="project-index">1</span><span class="project-name-area">济南蓝城桃李春风 (长清)</span><div class="project-actions"><button class="action-btn">✏️</button><button class="action-btn" style="color: rgb(231, 76, 60);">🗑️</button></div></div></div></div></div>
+    </div>
+    
+    <div class="resizer" id="dragMe"></div>
+    
+    <div id="map" class="leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" tabindex="0" style="outline-style: none;">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="搜索地名定位..." onkeypress="if(event.keyCode==13) searchPlace()">
+            <button onclick="searchPlace()">搜索</button>
+        </div>
+    <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(3.00002px, -3px, 0px);"><div class="leaflet-pane leaflet-tile-pane"><div class="leaflet-layer " style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 16; transform: translate3d(-1227px, -1122px, 0px) scale(4);"></div><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(0px, 0px, 0px) scale(1);"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=201&amp;y=104&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(49px, 34px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=202&amp;y=104&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(305px, 34px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=201&amp;y=105&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(49px, 290px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=202&amp;y=105&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(305px, 290px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=201&amp;y=103&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(49px, -222px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=202&amp;y=103&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(305px, -222px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=200&amp;y=104&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-207px, 34px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=203&amp;y=104&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(561px, 34px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=200&amp;y=105&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-207px, 290px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=203&amp;y=105&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(561px, 290px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=201&amp;y=106&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(49px, 546px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=202&amp;y=106&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(305px, 546px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=200&amp;y=103&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-207px, -222px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=203&amp;y=103&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(561px, -222px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=200&amp;y=106&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-207px, 546px, 0px); opacity: 1;"><img alt="" src="https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&amp;size=1&amp;scale=1&amp;style=8&amp;x=203&amp;y=106&amp;z=8" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(561px, 546px, 0px); opacity: 1;"></div></div></div><div class="leaflet-pane leaflet-overlay-pane"></div><div class="leaflet-pane leaflet-shadow-pane"></div><div class="leaflet-pane leaflet-marker-pane"><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-279" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(307px, 306px, 0px); z-index: 306;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-282" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(309px, 310px, 0px); z-index: 310;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-285" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(303px, 309px, 0px); z-index: 309;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-288" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(303px, 312px, 0px); z-index: 312;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-291" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(316px, 307px, 0px); z-index: 307;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-294" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(303px, 331px, 0px); z-index: 331;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-297" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(252px, 540px, 0px); z-index: 540;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-300" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(304px, 307px, 0px); z-index: 307;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-303" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(292px, 305px, 0px); z-index: 305;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-306" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(319px, 325px, 0px); z-index: 325;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-309" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(321px, 325px, 0px); z-index: 325;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-312" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(318px, 324px, 0px); z-index: 324;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-315" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(325px, 300px, 0px); z-index: 300;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-318" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(309px, 347px, 0px); z-index: 347;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-321" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(267px, 272px, 0px); z-index: 272;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-324" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(217px, 254px, 0px); z-index: 254;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-327" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3229px, 381px, 0px); z-index: 381;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-330" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3232px, 382px, 0px); z-index: 382;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-333" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3234px, 385px, 0px); z-index: 385;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-336" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3238px, 391px, 0px); z-index: 391;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-339" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3238px, 398px, 0px); z-index: 398;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-342" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3214px, 370px, 0px); z-index: 370;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-345" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3199px, 437px, 0px); z-index: 437;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-348" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3219px, 393px, 0px); z-index: 393;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-351" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3248px, 420px, 0px); z-index: 420;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-354" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3074px, 557px, 0px); z-index: 557;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-357" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3232px, 381px, 0px); z-index: 381;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-360" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3272px, 385px, 0px); z-index: 385;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-363" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3162px, 397px, 0px); z-index: 397;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-366" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3247px, 418px, 0px); z-index: 418;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-369" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3200px, 393px, 0px); z-index: 393;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-372" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3222px, 395px, 0px); z-index: 395;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-375" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3231px, 376px, 0px); z-index: 376;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-378" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3158px, 399px, 0px); z-index: 399;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-381" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3206px, 431px, 0px); z-index: 431;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-384" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3473px, 187px, 0px); z-index: 187;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-387" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3497px, 182px, 0px); z-index: 182;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-390" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3438px, 201px, 0px); z-index: 201;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-393" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3471px, 199px, 0px); z-index: 199;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-396" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3467px, 192px, 0px); z-index: 192;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-399" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3469px, 185px, 0px); z-index: 185;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-402" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3474px, 201px, 0px); z-index: 201;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-405" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3417px, 166px, 0px); z-index: 166;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-408" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3323px, 170px, 0px); z-index: 170;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-411" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3332px, 171px, 0px); z-index: 171;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-414" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3374px, 156px, 0px); z-index: 156;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-417" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3320px, 168px, 0px); z-index: 168;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-420" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3317px, 207px, 0px); z-index: 207;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-423" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3210px, 74px, 0px); z-index: 74;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-426" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3201px, 71px, 0px); z-index: 71;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-429" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(1988px, -1801px, 0px); z-index: -1801;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-432" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(1987px, -1801px, 0px); z-index: -1801;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-435" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(1988px, -1802px, 0px); z-index: -1802;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-438" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(1989px, -1801px, 0px); z-index: -1801;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-441" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(1986px, -1800px, 0px); z-index: -1800;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-444" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3432px, 379px, 0px); z-index: 379;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-447" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3468px, 527px, 0px); z-index: 527;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-450" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3145px, 318px, 0px); z-index: 318;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-453" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(3152px, 319px, 0px); z-index: 319;"><div style="background:#f1c40f;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-456" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(2443px, -167px, 0px); z-index: -167;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-459" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(2057px, -577px, 0px); z-index: -577;"><div style="background:#e74c3c;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div><div class="leaflet-marker-icon custom-icon leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" aria-describedby="leaflet-tooltip-462" style="margin-left: -7px; margin-top: -7px; width: 14px; height: 14px; transform: translate3d(2643px, -980px, 0px); z-index: -980;"><div style="background:#3498db;width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div></div></div><div class="leaflet-pane leaflet-tooltip-pane"><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-279" style="opacity: 0.9; transform: translate3d(317px, 293px, 0px);">1. 成都文殊坊</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-282" style="opacity: 0.9; transform: translate3d(319px, 297px, 0px);">2. 成都太古里 &amp; 博舍</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-285" style="opacity: 0.9; transform: translate3d(313px, 296px, 0px);">3. 成都宽窄巷子</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-288" style="opacity: 0.9; transform: translate3d(313px, 299px, 0px);">4. 成都锦里古街</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-291" style="opacity: 0.9; transform: translate3d(326px, 294px, 0px);">5. 成都万科天荟+东郊记忆</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-294" style="opacity: 0.9; transform: translate3d(313px, 318px, 0px);">6. 成都铁像寺水街 (一二期)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-297" style="opacity: 0.9; transform: translate3d(262px, 527px, 0px);">7. 成都禅驿·嘉定院子 (乐山大佛)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-300" style="opacity: 0.9; transform: translate3d(314px, 294px, 0px);">8. 成都院子</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-303" style="opacity: 0.9; transform: translate3d(302px, 292px, 0px);">9. 绿城凤起朝鸣 (金沙)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-306" style="opacity: 0.9; transform: translate3d(329px, 312px, 0px);">10. 德商锦江天玺 (三圣乡)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-309" style="opacity: 0.9; transform: translate3d(331px, 312px, 0px);">11. 新希望锦麟府 (三圣乡)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-312" style="opacity: 0.9; transform: translate3d(328px, 311px, 0px);">12. 锦江大院 (三圣乡)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-315" style="opacity: 0.9; transform: translate3d(335px, 287px, 0px);">13. 首开金地鹭鸣北湖 (成华)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-318" style="opacity: 0.9; transform: translate3d(319px, 334px, 0px);">14. 麓府大院 (天府新区)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-321" style="opacity: 0.9; transform: translate3d(277px, 259px, 0px);">15. 多利桃花源 (郫都红光)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-324" style="opacity: 0.9; transform: translate3d(227px, 241px, 0px);">16. 桃李春风 (都江堰柳街)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-327" style="opacity: 0.9; transform: translate3d(3239px, 368px, 0px);">1. 杭州吉祥里 (祥符老街)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-330" style="opacity: 0.9; transform: translate3d(3242px, 369px, 0px);">2. 杭州小河直街</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-333" style="opacity: 0.9; transform: translate3d(3244px, 372px, 0px);">3. 杭州大兜路</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-336" style="opacity: 0.9; transform: translate3d(3248px, 378px, 0px);">4. 杭州中国丝绸城</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-339" style="opacity: 0.9; transform: translate3d(3248px, 385px, 0px);">5. 杭州清河坊</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-342" style="opacity: 0.9; transform: translate3d(3224px, 357px, 0px);">6. 杭州玉鸟集</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-345" style="opacity: 0.9; transform: translate3d(3209px, 424px, 0px);">7. 杭州秦望水街</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-348" style="opacity: 0.9; transform: translate3d(3229px, 380px, 0px);">8. 杭州木守西溪</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-351" style="opacity: 0.9; transform: translate3d(3258px, 407px, 0px);">9. 杭州湘湖逍遥庄园</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-354" style="opacity: 0.9; transform: translate3d(3084px, 544px, 0px);">10. 杭州1977民宿 (建德)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-357" style="opacity: 0.9; transform: translate3d(3242px, 368px, 0px);">11. 杭州江南里</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-360" style="opacity: 0.9; transform: translate3d(3282px, 372px, 0px);">12. 融创杭州湾壹号 (钱塘)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-363" style="opacity: 0.9; transform: translate3d(3172px, 384px, 0px);">13. 杭州蓝绿双城湖印宸山 (临安)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-366" style="opacity: 0.9; transform: translate3d(3257px, 405px, 0px);">14. 杭州保亿湖风雅园</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-369" style="opacity: 0.9; transform: translate3d(3210px, 380px, 0px);">15. 世茂国风大境</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-372" style="opacity: 0.9; transform: translate3d(3232px, 382px, 0px);">16. 杭州-玺园·长流</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-375" style="opacity: 0.9; transform: translate3d(3241px, 363px, 0px);">17. 杭州-中天·璟樾青岚府</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-378" style="opacity: 0.9; transform: translate3d(3168px, 386px, 0px);">18. 杭州绿城桃李春风 (临安)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-381" style="opacity: 0.9; transform: translate3d(3216px, 418px, 0px);">19. 杭房·首望澜翠府 (富阳)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-384" style="opacity: 0.9; transform: translate3d(3483px, 174px, 0px);">1. 上海张园</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-387" style="opacity: 0.9; transform: translate3d(3507px, 169px, 0px);">2. 上海EKA·天物</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-390" style="opacity: 0.9; transform: translate3d(3448px, 188px, 0px);">3. 上海-蟠龙天地</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-393" style="opacity: 0.9; transform: translate3d(3481px, 186px, 0px);">4. 上海-万科龙华会</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-396" style="opacity: 0.9; transform: translate3d(3477px, 179px, 0px);">5. 上生·新所</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-399" style="opacity: 0.9; transform: translate3d(3479px, 172px, 0px);">6. 上海鸿寿坊</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-402" style="opacity: 0.9; transform: translate3d(3484px, 188px, 0px);">7. 上海西岸梦中心</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-405" style="opacity: 0.9; transform: translate3d(3427px, 153px, 0px);">8. 嘉北五个院子</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-408" style="opacity: 0.9; transform: translate3d(3333px, 157px, 0px);">1. 苏州仁恒仓街</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-411" style="opacity: 0.9; transform: translate3d(3342px, 158px, 0px);">2. 李公堤文创街区</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-414" style="opacity: 0.9; transform: translate3d(3384px, 143px, 0px);">3. 昆山大渔湾</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-417" style="opacity: 0.9; transform: translate3d(3330px, 155px, 0px);">4. 苏州有熊酒店</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-420" style="opacity: 0.9; transform: translate3d(3327px, 194px, 0px);">5. 苏州湾绿城·桃源里</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-423" style="opacity: 0.9; transform: translate3d(3220px, 61px, 0px);">1. 常青里文化街区</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-426" style="opacity: 0.9; transform: translate3d(3211px, 58px, 0px);">2. 青果巷历史文化街区</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-429" style="opacity: 0.9; transform: translate3d(1998px, -1814px, 0px);">1. 东南邑·和阳里 &amp; 念夏艺术中心</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-432" style="opacity: 0.9; transform: translate3d(1997px, -1814px, 0px);">2. 大同古城户部角</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-435" style="opacity: 0.9; transform: translate3d(1998px, -1815px, 0px);">3. 既下山 (大同)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-438" style="opacity: 0.9; transform: translate3d(1999px, -1814px, 0px);">4. 江鸿铂蓝五龙巷</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-441" style="opacity: 0.9; transform: translate3d(1996px, -1813px, 0px);">5. 凤台晓月壹号院</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-444" style="opacity: 0.9; transform: translate3d(3442px, 366px, 0px);">1. 宁波湾君澜理酒店</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-447" style="opacity: 0.9; transform: translate3d(3478px, 514px, 0px);">2. 宁波 桃李春风</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-450" style="opacity: 0.9; transform: translate3d(3155px, 305px, 0px);">1. 绿城·安吉桃花源</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-453" style="opacity: 0.9; transform: translate3d(3162px, 306px, 0px);">2. 安吉悦榕庄</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-456" style="opacity: 0.9; transform: translate3d(2453px, -180px, 0px);">1. 阜阳罍街 (双清湾)</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-459" style="opacity: 0.9; transform: translate3d(2067px, -590px, 0px);">1. 郑州-亳都新巷</div><div class="leaflet-tooltip map-label leaflet-zoom-animated leaflet-tooltip-right" role="tooltip" id="leaflet-tooltip-462" style="opacity: 0.9; transform: translate3d(2653px, -993px, 0px);">1. 济南蓝城桃李春风 (长清)</div></div><div class="leaflet-pane leaflet-popup-pane"></div><div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(51791.5px, 26951px, 0px) scale(128);"></div></div><div class="leaflet-control-container"><div class="leaflet-top leaflet-left"><div class="leaflet-control-zoom leaflet-bar leaflet-control"><a class="leaflet-control-zoom-in" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right"></div><div class="leaflet-bottom leaflet-left"></div><div class="leaflet-bottom leaflet-right"><div class="leaflet-control-attribution leaflet-control"><a href="https://leafletjs.com" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> Map data © Gaode</div></div></div></div>
+</div>
+
+<!-- 详情弹窗 -->
+<div class="modal" id="detailModal" style="display: none;">
+    <div class="modal-content">
+        <div class="modal-header">
+            <span id="modalTitle">麓府大院 (天府新区)</span>
+            <div>
+                <span class="auto-save-hint" id="saveHint" style="display: none;">已自动保存</span>
+                <button onclick="saveAndClose()" style="border:none; background:none; font-size:24px; cursor:pointer; color:#333;">✕</button>
+            </div>
+        </div>
+        <div class="modal-body" id="modalBody">
+            <div class="section-title">📷 调研相册 (垂直浏览)</div>
+            <div class="gallery-container">
+                <div id="galleryList" class="gallery-list"><div class="add-image-card"><div class="add-image-icon"><i class="fa-solid fa-plus"></i></div><div class="add-image-text">添加图片</div></div></div>
+            </div>
+            <input type="file" id="inputAlbum" accept="image/*" style="display:none" onchange="handleImageFile(this)">
+            <input type="file" id="inputCamera" accept="image/*" capture="environment" style="display:none" onchange="handleImageFile(this)">
+            <div class="section-title">📝 总体考察心得</div>
+            <div class="note-container">
+                <textarea id="detailText" class="main-note" placeholder="在此输入考察笔记，关闭窗口自动保存..."></textarea>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 来源询问弹窗 (增加关闭按钮) -->
+<div id="sourceAskModal" class="modal" style="z-index: 3100; display: none;">
+    <div class="modal-content" style="height: auto; width: 320px; padding: 25px; text-align: center; border:none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); position:relative;">
+        <div class="modal-close-btn" onclick="document.getElementById('sourceAskModal').style.display='none'">✕</div>
+        <h3 style="margin-top:0; color:var(--primary-color);">选择图片来源</h3>
+        <div style="display: flex; gap: 15px; margin-top: 25px;">
+            <button onclick="selectSource('album')" style="flex:1; padding: 15px; background: #fff; border: 1px solid #ddd; border-radius: 8px; cursor: pointer; display:flex; flex-direction:column; align-items:center; gap:5px;"><i class="fa-regular fa-images" style="font-size:24px; color:#27ae60;"></i><span>手机相册</span></button>
+            <button onclick="selectSource('camera')" style="flex:1; padding: 15px; background: #fff; border: 1px solid #ddd; border-radius: 8px; cursor: pointer; display:flex; flex-direction:column; align-items:center; gap:5px;"><i class="fa-solid fa-camera" style="font-size:24px; color:#2980b9;"></i><span>现场拍照</span></button>
+        </div>
+    </div>
+</div>
+
+<!-- 压缩询问弹窗 -->
+<div id="compressAskModal" class="modal" style="z-index: 3200;">
+    <div class="modal-content" style="height: auto; width: 320px; padding: 25px; text-align: center; border:none; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
+        <h3 style="margin-top:0; color:var(--primary-color);">图片处理</h3>
+        <p style="color:#555; margin: 15px 0;">是否启用智能压缩？<br><span style="font-size:12px;color:#999;">(推荐：压缩能显著减小文件体积，加载更快)</span></p>
+        <div style="display: flex; gap: 15px; margin-top: 25px;">
+            <button onclick="confirmCompression(true)" style="flex:1; padding: 12px; background: var(--accent-color); color: white; border: none; border-radius: 8px; cursor: pointer; font-weight:bold;">✅ 是 (压缩)</button>
+            <button onclick="confirmCompression(false)" style="flex:1; padding: 12px; background: #eee; color: #555; border: none; border-radius: 8px; cursor: pointer;">否 (原图)</button>
+        </div>
+    </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <button id="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img id="lightboxImg" src="">
+</div>
+
+<canvas id="compressCanvas" style="display:none;"></canvas>
+
+<script id="mainData">
+let projectData = {
+  "成都": [
+    {
+      "name": "成都文殊坊",
+      "type": "Commercial",
+      "lat": 30.674,
+      "lng": 104.0735
+    },
+    {
+      "name": "成都太古里 & 博舍",
+      "type": "Commercial",
+      "lat": 30.6555,
+      "lng": 104.0825
+    },
+    {
+      "name": "成都宽窄巷子",
+      "type": "Commercial",
+      "lat": 30.6635,
+      "lng": 104.0535
+    },
+    {
+      "name": "成都锦里古街",
+      "type": "Commercial",
+      "lat": 30.6455,
+      "lng": 104.0495
+    },
+    {
+      "name": "成都万科天荟+东郊记忆",
+      "type": "Commercial",
+      "lat": 30.66881296149365,
+      "lng": 104.12249565124512
+    },
+    {
+      "name": "成都铁像寺水街 (一二期)",
+      "type": "Commercial",
+      "lat": 30.558,
+      "lng": 104.049
+    },
+    {
+      "name": "成都禅驿·嘉定院子 (乐山大佛)",
+      "type": "Hotel",
+      "lat": 29.562,
+      "lng": 103.774
+    },
+    {
+      "name": "成都院子",
+      "type": "Residential",
+      "lat": 30.67,
+      "lng": 104.055
+    },
+    {
+      "name": "绿城凤起朝鸣 (金沙)",
+      "type": "Residential",
+      "lat": 30.682,
+      "lng": 103.993
+    },
+    {
+      "name": "德商锦江天玺 (三圣乡)",
+      "type": "Residential",
+      "lat": 30.584,
+      "lng": 104.142
+    },
+    {
+      "name": "新希望锦麟府 (三圣乡)",
+      "type": "Residential",
+      "lat": 30.585,
+      "lng": 104.148
+    },
+    {
+      "name": "锦江大院 (三圣乡)",
+      "type": "Residential",
+      "lat": 30.59,
+      "lng": 104.135
+    },
+    {
+      "name": "首开金地鹭鸣北湖 (成华)",
+      "type": "Residential",
+      "lat": 30.704,
+      "lng": 104.172
+    },
+    {
+      "name": "麓府大院 (天府新区)",
+      "type": "Residential",
+      "lat": 30.48,
+      "lng": 104.085,
+      "images": [],
+      "details": ""
+    },
+    {
+      "name": "多利桃花源 (郫都红光)",
+      "type": "Residential",
+      "lat": 30.835,
+      "lng": 103.855
+    },
+    {
+      "name": "桃李春风 (都江堰柳街)",
+      "type": "Residential",
+      "lat": 30.92,
+      "lng": 103.58
+    }
+  ],
+  "杭州": [
+    {
+      "name": "杭州吉祥里 (祥符老街)",
+      "type": "Commercial",
+      "lat": 30.323055,
+      "lng": 120.122822
+    },
+    {
+      "name": "杭州小河直街",
+      "type": "Commercial",
+      "lat": 30.315512,
+      "lng": 120.143521
+    },
+    {
+      "name": "杭州大兜路",
+      "type": "Commercial",
+      "lat": 30.300567,
+      "lng": 120.153891
+    },
+    {
+      "name": "杭州中国丝绸城",
+      "type": "Commercial",
+      "lat": 30.273211,
+      "lng": 120.175654
+    },
+    {
+      "name": "杭州清河坊",
+      "type": "Commercial",
+      "lat": 30.242345,
+      "lng": 120.173567
+    },
+    {
+      "name": "杭州玉鸟集",
+      "type": "Commercial",
+      "lat": 30.371234,
+      "lng": 120.043567
+    },
+    {
+      "name": "杭州秦望水街",
+      "type": "Commercial",
+      "lat": 30.053211,
+      "lng": 119.958765
+    },
+    {
+      "name": "杭州木守西溪",
+      "type": "Hotel",
+      "lat": 30.264211,
+      "lng": 120.069123
+    },
+    {
+      "name": "杭州湘湖逍遥庄园",
+      "type": "Hotel",
+      "lat": 30.137654,
+      "lng": 120.226789
+    },
+    {
+      "name": "杭州1977民宿 (建德)",
+      "type": "Hotel",
+      "lat": 29.484567,
+      "lng": 119.275432
+    },
+    {
+      "name": "杭州江南里",
+      "type": "Residential",
+      "lat": 30.321567,
+      "lng": 120.142345
+    },
+    {
+      "name": "融创杭州湾壹号 (钱塘)",
+      "type": "Residential",
+      "lat": 30.302567,
+      "lng": 120.359432
+    },
+    {
+      "name": "杭州蓝绿双城湖印宸山 (临安)",
+      "type": "Residential",
+      "lat": 30.244678,
+      "lng": 119.755432
+    },
+    {
+      "name": "杭州保亿湖风雅园",
+      "type": "Residential",
+      "lat": 30.143567,
+      "lng": 120.223456
+    },
+    {
+      "name": "世茂国风大境",
+      "type": "Residential",
+      "lat": 30.265432,
+      "lng": 119.965432
+    },
+    {
+      "name": "杭州-玺园·长流",
+      "type": "Residential",
+      "lat": 30.255432,
+      "lng": 120.085678
+    },
+    {
+      "name": "杭州-中天·璟樾青岚府",
+      "type": "Residential",
+      "lat": 30.345678,
+      "lng": 120.135678
+    },
+    {
+      "name": "杭州绿城桃李春风 (临安)",
+      "type": "Residential",
+      "lat": 30.233567,
+      "lng": 119.734567
+    },
+    {
+      "name": "杭房·首望澜翠府 (富阳)",
+      "type": "Residential",
+      "lat": 30.081234,
+      "lng": 119.997654
+    }
+  ],
+  "上海": [
+    {
+      "name": "上海张园",
+      "type": "Commercial",
+      "lat": 31.234321,
+      "lng": 121.464567
+    },
+    {
+      "name": "上海EKA·天物",
+      "type": "Commercial",
+      "lat": 31.261234,
+      "lng": 121.594567
+    },
+    {
+      "name": "上海-蟠龙天地",
+      "type": "Commercial",
+      "lat": 31.17189,
+      "lng": 121.273456
+    },
+    {
+      "name": "上海-万科龙华会",
+      "type": "Commercial",
+      "lat": 31.178654,
+      "lng": 121.453678
+    },
+    {
+      "name": "上生·新所",
+      "type": "Commercial",
+      "lat": 31.211567,
+      "lng": 121.433678
+    },
+    {
+      "name": "上海鸿寿坊",
+      "type": "Commercial",
+      "lat": 31.246789,
+      "lng": 121.441234
+    },
+    {
+      "name": "上海西岸梦中心",
+      "type": "Commercial",
+      "lat": 31.169876,
+      "lng": 121.470567
+    },
+    {
+      "name": "嘉北五个院子",
+      "type": "Hotel",
+      "lat": 31.335678,
+      "lng": 121.155432
+    }
+  ],
+  "苏州": [
+    {
+      "name": "苏州仁恒仓街",
+      "type": "Commercial",
+      "lat": 31.318234,
+      "lng": 120.638567
+    },
+    {
+      "name": "李公堤文创街区",
+      "type": "Commercial",
+      "lat": 31.311234,
+      "lng": 120.691567
+    },
+    {
+      "name": "昆山大渔湾",
+      "type": "Commercial",
+      "lat": 31.383567,
+      "lng": 120.921567
+    },
+    {
+      "name": "苏州有熊酒店",
+      "type": "Hotel",
+      "lat": 31.326567,
+      "lng": 120.623567
+    },
+    {
+      "name": "苏州湾绿城·桃源里",
+      "type": "Residential",
+      "lat": 31.140234,
+      "lng": 120.610567
+    }
+  ],
+  "常州": [
+    {
+      "name": "常青里文化街区",
+      "type": "Commercial",
+      "lat": 31.763456,
+      "lng": 120.020567
+    },
+    {
+      "name": "青果巷历史文化街区",
+      "type": "Commercial",
+      "lat": 31.778234,
+      "lng": 119.970567
+    }
+  ],
+  "大同": [
+    {
+      "name": "东南邑·和阳里 & 念夏艺术中心",
+      "type": "Commercial",
+      "lat": 40.092567,
+      "lng": 113.308678
+    },
+    {
+      "name": "大同古城户部角",
+      "type": "Commercial",
+      "lat": 40.091567,
+      "lng": 113.302678
+    },
+    {
+      "name": "既下山 (大同)",
+      "type": "Hotel",
+      "lat": 40.093567,
+      "lng": 113.305678
+    },
+    {
+      "name": "江鸿铂蓝五龙巷",
+      "type": "Residential",
+      "lat": 40.090567,
+      "lng": 113.310678
+    },
+    {
+      "name": "凤台晓月壹号院",
+      "type": "Residential",
+      "lat": 40.085678,
+      "lng": 113.295678
+    }
+  ],
+  "宁波": [
+    {
+      "name": "宁波湾君澜理酒店",
+      "type": "Hotel",
+      "lat": 30.330234,
+      "lng": 121.240567
+    },
+    {
+      "name": "宁波 桃李春风",
+      "type": "Residential",
+      "lat": 29.625234,
+      "lng": 121.435567
+    }
+  ],
+  "安吉": [
+    {
+      "name": "绿城·安吉桃花源",
+      "type": "Residential",
+      "lat": 30.617234,
+      "lng": 119.663567
+    },
+    {
+      "name": "安吉悦榕庄",
+      "type": "Hotel",
+      "lat": 30.613234,
+      "lng": 119.700567
+    }
+  ],
+  "阜阳": [
+    {
+      "name": "阜阳罍街 (双清湾)",
+      "type": "Commercial",
+      "lat": 32.885234,
+      "lng": 115.805567
+    }
+  ],
+  "郑州": [
+    {
+      "name": "郑州-亳都新巷",
+      "type": "Commercial",
+      "lat": 34.757234,
+      "lng": 113.687567
+    }
+  ],
+  "济南": [
+    {
+      "name": "济南蓝城桃李春风 (长清)",
+      "type": "Residential",
+      "lat": 36.555234,
+      "lng": 116.905567
+    }
+  ]
+};
+</script>
+
+<script>
+// --- 全局变量 ---
+let map, markers = [], editingProject = null;
+let currentPhotos = [];
+let pendingUploadType = null;
+let useCompression = true;
+let activeMarker = null;
+
+// --- 初始化 ---
+document.addEventListener('DOMContentLoaded', function() {
+    // 检查协议，如果为 file:// 则提示录音功能受限
+    if (location.protocol === 'file:') {
+        alert("⚠️ 注意：您当前直接打开了文件（file://协议）。\n\n浏览器的安全策略禁止在此模式下使用录音功能。\n\n如需使用录音，请将此文件放置在本地服务器或 Web 服务器（https）上运行。");
+    }
+
+    map = L.map('map').setView([30.655, 104.08], 6);
+    L.tileLayer('https://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}', {
+        attribution: 'Map data &copy; Gaode', minZoom: 3, maxZoom: 18
+    }).addTo(map);
+    renderList();
+    initResizer();
+    initLightboxZoom();
+    
+    // 点击地图空白处取消激活
+    map.on('click', function(e) {
+        if(activeMarker) deactivateMarker(activeMarker);
+    });
+});
+
+function deactivateMarker(marker) {
+    if(marker.dragging) marker.dragging.disable();
+    if(marker.getElement()) marker.getElement().classList.remove('active-marker');
+    activeMarker = null;
+}
+
+// --- 渲染逻辑 ---
+function renderList() {
+    const container = document.getElementById('listContainer');
+    container.innerHTML = '';
+    markers.forEach(m => map.removeLayer(m));
+    markers = [];
+
+    for (let city in projectData) {
+        const group = document.createElement('div');
+        group.className = 'city-group';
+        const header = document.createElement('div');
+        header.className = 'city-header';
+        header.innerHTML = `<span>🏙️ ${city} (${projectData[city].length})</span>`;
+        header.onclick = () => zoomToCity(city);
+        
+        const actionsDiv = document.createElement('div');
+        const addBtn = document.createElement('button');
+        addBtn.className = 'action-btn'; addBtn.style.cssText = 'background:#3498db;color:white;border:none;margin-right:5px;'; addBtn.innerText = '+';
+        addBtn.onclick = (e) => { e.stopPropagation(); addProject(city); };
+        const delBtn = document.createElement('button');
+        delBtn.className = 'action-btn'; delBtn.style.cssText = 'background:#999;color:white;border:none;'; delBtn.innerText = '🗑️';
+        delBtn.onclick = (e) => { e.stopPropagation(); deleteCity(city); };
+
+        actionsDiv.appendChild(addBtn); actionsDiv.appendChild(delBtn);
+        header.appendChild(actionsDiv); group.appendChild(header);
+
+        const pList = document.createElement('div'); pList.className = 'project-list';
+        projectData[city].forEach((proj, index) => {
+            const row = document.createElement('div');
+            row.id = `row-${city}-${index}`;
+            row.className = 'project-row';
+            row.onclick = () => focusOnMap(city, index, row);
+            row.innerHTML = `<span class="drag-handle">⋮⋮</span><span class="project-index">${index + 1}</span><span class="project-name-area">${proj.name}</span>`;
+            
+            const acts = document.createElement('div'); acts.className = 'project-actions';
+            const editBtn = document.createElement('button'); editBtn.className = 'action-btn'; editBtn.innerHTML = '✏️';
+            editBtn.onclick = (e) => { e.stopPropagation(); renameProject(city, index); };
+            const delItemBtn = document.createElement('button'); delItemBtn.className = 'action-btn'; delItemBtn.innerHTML = '🗑️';
+            delItemBtn.style.color = '#e74c3c';
+            delItemBtn.onclick = (e) => { e.stopPropagation(); deleteProject(city, index); };
+            
+            acts.appendChild(editBtn); acts.appendChild(delItemBtn);
+            row.appendChild(acts); pList.appendChild(row);
+
+            addMarkerToMap(proj, city, index, row);
+        });
+        
+        new Sortable(pList, { handle: '.drag-handle', animation: 150, onEnd: (e) => {
+            const item = projectData[city].splice(e.oldIndex, 1)[0];
+            projectData[city].splice(e.newIndex, 0, item);
+            renderList();
+        }});
+
+        group.appendChild(pList); container.appendChild(group);
+    }
+}
+
+function addMarkerToMap(proj, city, index, rowEl) {
+    const color = proj.type === 'Commercial' ? '#e74c3c' : (proj.type === 'Hotel' ? '#f1c40f' : '#3498db');
+    const icon = L.divIcon({
+        className: 'custom-icon',
+        html: `<div style="background:${color};width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 4px black;"></div>`,
+        iconSize: [14, 14], iconAnchor: [7, 7]
+    });
+    
+    // 初始化不可拖拽
+    const marker = L.marker([proj.lat, proj.lng], { icon: icon, draggable: false }).addTo(map);
+    
+    marker.bindTooltip(`${index + 1}. ${proj.name}`, { permanent: true, direction: 'right', className: 'map-label', offset: [10, 0] });
+    
+    let previewImg = (proj.images && proj.images.length > 0) ? proj.images[0].src : "";
+    let imgHtml = previewImg ? `<div style="width:100%;height:100px;background-image:url('${previewImg}');background-size:cover;background-position:center;border-radius:6px;margin-bottom:8px;"></div>` : '';
+
+    const content = `
+        <div style="text-align:center; min-width:220px">
+            ${imgHtml}
+            <strong>${index + 1}. ${proj.name}</strong><br>
+            <div style="margin-top:10px; display:flex; gap:5px; flex-wrap:wrap;">
+                <button onclick="openDetail('${city}', ${index})" style="flex:1;background:#3498db;color:white;border:none;padding:8px;border-radius:4px;cursor:pointer;font-weight:bold;">📝 深度调研</button>
+                <div class="nav-wrapper" style="flex:1;">
+                    <button onclick="toggleNavMenu(this)" style="width:100%; background:#27ae60; color:white; border:none; padding:8px; border-radius:4px; cursor:pointer; font-size:13px; font-weight:bold; display:flex; justify-content:center; align-items:center;">
+                        🚗 导航 <span style="font-size:10px; margin-left:3px;">▼</span>
+                    </button>
+                    <div class="nav-options">
+                        <a href="https://uri.amap.com/marker?position=${proj.lng},${proj.lat}&name=${encodeURIComponent(proj.name)}" target="_blank">高德地图</a>
+                        <a href="http://api.map.baidu.com/marker?location=${proj.lat},${proj.lng}&title=${encodeURIComponent(proj.name)}&content=${encodeURIComponent(proj.name)}&output=html" target="_blank">百度地图</a>
+                        <a href="https://common.diditaxi.com.cn/general/webEntry" target="_blank">滴滴出行</a>
+                    </div>
+                </div>
+            </div>
+            <div style="margin-top:5px;">
+                <button onclick="deleteProject('${city}', ${index})" style="width:100%; background:#e74c3c; color:white; border:none; padding:5px; border-radius:4px; cursor:pointer; font-size:12px;">🗑️ 删除此项目</button>
+            </div>
+            <div style="font-size:10px;color:#999;margin-top:5px;">(点击激活后可拖拽移动)</div>
+        </div>
+    `;
+    marker.bindPopup(content);
+    
+    marker.on('dragend', (e) => { const np = e.target.getLatLng(); proj.lat = np.lat; proj.lng = np.lng; });
+    
+    // 点击激活逻辑
+    marker.on('click', (e) => {
+        L.DomEvent.stopPropagation(e);
+        if (activeMarker !== marker) {
+            if(activeMarker) deactivateMarker(activeMarker);
+            activeMarker = marker; 
+            marker.dragging.enable();
+            if(marker.getElement()) marker.getElement().classList.add('active-marker');
+            scrollToSidebar(city, index);
+        }
+    });
+
+    proj._marker = marker; markers.push(marker);
+}
+
+// --- 详情管理 ---
+window.openDetail = function(city, index) {
+    editingProject = projectData[city][index];
+    document.getElementById('modalTitle').innerText = editingProject.name;
+    document.getElementById('detailText').value = editingProject.details || "";
+    if (!editingProject.images) editingProject.images = [];
+    currentPhotos = JSON.parse(JSON.stringify(editingProject.images));
+    renderGallery();
+    document.getElementById('detailModal').style.display = 'flex';
+    map.closePopup();
+    
+    const hint = document.getElementById('saveHint');
+    hint.style.display = 'inline';
+    setTimeout(() => hint.style.display = 'none', 2000);
+};
+
+window.saveAndClose = function() {
+    if (editingProject) {
+        editingProject.details = document.getElementById('detailText').value;
+        editingProject.images = [...currentPhotos];
+        renderList();
+    }
+    document.getElementById('detailModal').style.display = 'none';
+    editingProject = null;
+};
+
+// --- 图片处理 ---
+function showLoading(show) {
+    document.getElementById('loadingOverlay').style.display = show ? 'flex' : 'none';
+}
+
+window.handleImageFile = function(input) {
+    if (input.files && input.files[0]) {
+        const file = input.files[0];
+        showLoading(true);
+        setTimeout(() => {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                if (!useCompression) {
+                    addPhoto(e.target.result);
+                    showLoading(false);
+                } else {
+                    const img = new Image();
+                    img.src = e.target.result;
+                    img.onload = () => {
+                        try {
+                            const canvas = document.getElementById('compressCanvas');
+                            const ctx = canvas.getContext('2d');
+                            const MAX = 1000; 
+                            let w = img.width, h = img.height;
+                            if (w > MAX || h > MAX) { if (w > h) { h *= MAX/w; w = MAX; } else { w *= MAX/h; h = MAX; } }
+                            canvas.width = w; canvas.height = h;
+                            ctx.drawImage(img, 0, 0, w, h);
+                            addPhoto(canvas.toDataURL('image/jpeg', 0.7));
+                        } catch(err) {
+                            alert("图片处理出错: " + err);
+                        } finally {
+                            showLoading(false);
+                        }
+                    };
+                    img.onerror = () => { alert("图片无效"); showLoading(false); };
+                }
+            };
+            reader.readAsDataURL(file);
+            input.value = ''; 
+        }, 50);
+    }
+};
+
+function addPhoto(src) {
+    currentPhotos.push({ src: src, caption: "" });
+    renderGallery();
+    setTimeout(() => {
+       const galleryList = document.getElementById('galleryList');
+       if(galleryList.lastElementChild) {
+           galleryList.lastElementChild.scrollIntoView({behavior: "smooth"});
+       }
+    }, 100);
+}
+
+function renderGallery() {
+    const list = document.getElementById('galleryList');
+    list.innerHTML = '';
+    
+    currentPhotos.forEach((photo, i) => {
+        const entry = document.createElement('div');
+        entry.className = 'image-entry';
+        
+        const delBtn = document.createElement('button');
+        delBtn.className = 'btn-remove-photo'; delBtn.innerHTML = '✕';
+        delBtn.onclick = () => { if(confirm('删除这张照片?')) { currentPhotos.splice(i, 1); renderGallery(); } };
+        
+        const wrap = document.createElement('div');
+        wrap.className = 'img-wrap';
+        wrap.onclick = () => showLightbox(photo.src);
+        const img = document.createElement('img'); img.src = photo.src;
+        wrap.appendChild(img);
+        
+        const caption = document.createElement('textarea');
+        caption.placeholder = "照片描述...";
+        caption.value = photo.caption || "";
+        caption.onchange = (e) => { currentPhotos[i].caption = e.target.value; }; 
+        
+        // --- 录音功能 (点击开始/停止) ---
+        if(!photo.audios) photo.audios = [];
+
+        const audioSection = document.createElement('div');
+        audioSection.className = 'audio-section';
+        
+        const recordDiv = document.createElement('div');
+        recordDiv.className = 'audio-recorder';
+        
+        const recordBtn = document.createElement('button');
+        recordBtn.className = 'btn-record';
+        recordBtn.innerHTML = '🎤 点击录音';
+        
+        const audioList = document.createElement('div');
+        audioList.className = 'audio-list';
+        
+        // 渲染已有录音 (带删除功能)
+        const renderPlayers = () => {
+            audioList.innerHTML = '';
+            photo.audios.forEach((audioSrc, idx) => {
+                const item = document.createElement('div');
+                item.className = 'audio-item';
+                
+                const player = document.createElement('audio');
+                player.controls = true;
+                player.className = 'audio-player';
+                player.src = audioSrc;
+                
+                const deleteBtn = document.createElement('button');
+                deleteBtn.className = 'btn-delete-audio';
+                deleteBtn.innerHTML = '<i class="fa-solid fa-trash"></i>';
+                deleteBtn.onclick = () => {
+                    if(confirm("删除这条录音?")) {
+                        photo.audios.splice(idx, 1);
+                        renderPlayers(); // 重新渲染列表
+                    }
+                };
+                
+                item.appendChild(player);
+                item.appendChild(deleteBtn);
+                audioList.appendChild(item);
+            });
+        };
+        renderPlayers();
+
+        // 录音逻辑 (Click Toggle)
+        let mediaRecorder = null;
+        let audioChunks = [];
+        let isRecording = false;
+        
+        recordBtn.onclick = () => {
+            if(!isRecording) {
+                // 开始录音
+                if(navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                    navigator.mediaDevices.getUserMedia({ audio: true }).then(stream => {
+                        mediaRecorder = new MediaRecorder(stream);
+                        audioChunks = [];
+                        mediaRecorder.start();
+                        isRecording = true;
+                        recordBtn.classList.add('recording');
+                        recordBtn.innerHTML = '🔴 录音中 (点击停止)';
+                        
+                        mediaRecorder.ondataavailable = event => audioChunks.push(event.data);
+                        
+                        mediaRecorder.onstop = () => {
+                            const audioBlob = new Blob(audioChunks, { type: 'audio/wav' });
+                            const reader = new FileReader();
+                            reader.readAsDataURL(audioBlob);
+                            reader.onloadend = () => {
+                                const base64data = reader.result;
+                                photo.audios.push(base64data);
+                                renderPlayers(); // 刷新列表
+                            };
+                            // 重置按钮状态
+                            isRecording = false;
+                            recordBtn.classList.remove('recording');
+                            recordBtn.innerHTML = '🎤 点击录音';
+                        };
+                    }).catch(err => alert("无法录音(需HTTPS/本地): " + err));
+                } else alert("浏览器不支持录音");
+            } else {
+                // 停止录音
+                if(mediaRecorder && mediaRecorder.state !== 'inactive') {
+                    mediaRecorder.stop();
+                }
+            }
+        };
+
+        recordDiv.appendChild(recordBtn);
+        audioSection.appendChild(recordDiv);
+        audioSection.appendChild(audioList);
+
+        entry.appendChild(delBtn);
+        entry.appendChild(wrap);
+        entry.appendChild(caption);
+        entry.appendChild(audioSection);
+        list.appendChild(entry);
+    });
+
+    const addCard = document.createElement('div');
+    addCard.className = 'add-image-card';
+    addCard.innerHTML = `<div class="add-image-icon"><i class="fa-solid fa-plus"></i></div><div class="add-image-text">添加图片</div>`;
+    addCard.onclick = openSourceModal; 
+    list.appendChild(addCard);
+}
+
+// --- PDF 导出 ---
+window.exportPDF = function() {
+    showLoading(true);
+    document.getElementById('loadingText').innerText = "生成PDF中...";
+    
+    const content = document.createElement('div');
+    content.style.fontFamily = '"Microsoft YaHei", sans-serif';
+    content.style.padding = '20px';
+    content.style.color = '#333';
+    content.style.background = '#fff';
+    
+    let html = '<h1 style="text-align:center; margin-bottom:30px;">商业考察调研报告</h1>';
+    
+    for (let city in projectData) {
+        html += `<h2 style="font-size:24px; border-bottom:2px solid #2c3e50; padding-bottom:10px; margin-top:30px; page-break-after: avoid;">${city}</h2>`;
+        
+        projectData[city].forEach((proj, index) => {
+            html += `<div style="margin-bottom:30px; page-break-inside: avoid;">`;
+            html += `<h3 style="font-size:18px; color:#2c3e50; margin-bottom:10px; background:#f0f2f5; padding:8px; border-radius:4px;">${index+1}. ${proj.name} <span style="font-size:14px;color:#666;font-weight:normal;">(${proj.type || '未分类'})</span></h3>`;
+            
+            if (proj.details) {
+                html += `<div style="background:#fff; padding:10px; border-left:4px solid #3498db; margin-bottom:15px; font-size:14px; line-height:1.6;"><strong>📝 考察心得：</strong><br>${proj.details.replace(/\n/g, '<br>')}</div>`;
+            }
+            
+            if (proj.images && proj.images.length > 0) {
+                html += `<div style="display:flex; flex-wrap:wrap; gap:15px;">`;
+                proj.images.forEach(img => {
+                    html += `
+                        <div style="width: 45%; margin-bottom:10px; border:1px solid #eee; padding:5px; border-radius:4px; page-break-inside: avoid; background:#fff;">
+                            <img src="${img.src}" style="width:100%; height:200px; object-fit:cover; display:block; margin-bottom:5px; border-radius:4px;">
+                            <div style="font-size:12px; color:#555; min-height:20px; line-height:1.4;">${img.caption || '暂无描述'}</div>
+                        </div>
+                    `;
+                });
+                html += `</div>`;
+            } else {
+                html += `<div style="font-size:12px; color:#999; font-style:italic; padding-left:10px;">暂无调研图片</div>`;
+            }
+            html += `</div>`;
+        });
+    }
+    content.innerHTML = html;
+    
+    const opt = {
+        margin: 10,
+        filename: `商业考察报告_${new Date().toISOString().slice(0,10)}.pdf`,
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2, useCORS: true },
+        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+        pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
+    };
+    
+    html2pdf().set(opt).from(content).save().then(() => {
+        showLoading(false);
+        document.getElementById('loadingText').innerText = "处理中...";
+    }).catch(err => {
+        alert("PDF生成失败: " + err);
+        showLoading(false);
+    });
+};
+
+// ... 其他保持不变 ...
+window.zoomToCity = function(city) { const projs = projectData[city]; if(!projs || projs.length === 0) return; map.fitBounds(L.latLngBounds(projs.map(p => [p.lat, p.lng])), { padding: [50, 50], maxZoom: 15 }); };
+function focusOnMap(city, index, rowEl) { const proj = projectData[city][index]; map.setView([proj.lat, proj.lng], 16); proj._marker.openPopup(); document.querySelectorAll('.project-row').forEach(r => r.classList.remove('active')); rowEl.classList.add('active'); }
+window.addCity = function() { const n = prompt("新城市名称:"); if(n && !projectData[n]) { projectData[n] = []; renderList(); } };
+window.deleteCity = function(city) { if(confirm(`删除 ${city}?`)) { delete projectData[city]; renderList(); } };
+window.addProject = function(city) { const n = prompt("项目名称:"); if(n) { const c = map.getCenter(); projectData[city].push({ name: n, type: "Commercial", lat: c.lat, lng: c.lng, images: [] }); renderList(); } };
+window.deleteProject = function(city, index) { if(confirm("删除项目?")) { projectData[city].splice(index, 1); renderList(); } };
+window.renameProject = function(city, index) { const n = prompt("新名称:", projectData[city][index].name); if(n) { projectData[city][index].name = n; renderList(); } };
+window.searchPlace = function() { const q = document.getElementById('searchInput').value; if(!q) return; fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(q)}&limit=1&accept-language=zh-CN&countrycodes=cn`).then(r=>r.json()).then(d=>{ if(d[0]) { const lat = parseFloat(d[0].lat), lon = parseFloat(d[0].lon); map.setView([lat, lon], 15); L.popup().setLatLng([lat, lon]).setContent(`搜索结果: ${q}`).openOn(map); } else alert("未找到地名"); }); };
+window.exportJSON = function() { const clean = JSON.parse(JSON.stringify(projectData, (k,v) => k === '_marker' ? undefined : v)); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(clean, null, 2)], {type : 'application/json'})); a.download = `商业考察数据_${new Date().toISOString().slice(0,10)}.json`; a.click(); };
+window.exportHTML = function() { const cleanData = JSON.parse(JSON.stringify(projectData, (k,v) => k === '_marker' ? undefined : v)); let htmlContent = document.documentElement.outerHTML; const dataString = `\nlet projectData = ${JSON.stringify(cleanData, null, 2)};\n`; htmlContent = htmlContent.replace(/<script id="mainData">[\s\S]*?<\/script>/, `<script id="mainData">${dataString}<\/script>`); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([htmlContent], {type : 'text/html'})); a.download = `商业考察报告_${new Date().toISOString().slice(0,10)}.html`; a.click(); };
+window.importData = function(input) { const file = input.files[0]; if(!file) return; const reader = new FileReader(); reader.onload = (e) => { try { projectData = JSON.parse(e.target.result); renderList(); alert("✅ 读取成功！"); } catch(err) { alert("❌ 文件错误"); } }; reader.readAsText(file); };
+window.toggleNavMenu = function(btn) { const menu = btn.nextElementSibling; document.querySelectorAll('.nav-options').forEach(el => { if(el !== menu) el.style.display = 'none'; }); menu.style.display = (menu.style.display === 'flex') ? 'none' : 'flex'; };
+document.addEventListener('click', function(e) { if(!e.target.closest('.nav-wrapper')) document.querySelectorAll('.nav-options').forEach(el => el.style.display = 'none'); });
+function scrollToSidebar(city, index) { const rowId = `row-${city}-${index}`; const row = document.getElementById(rowId); if (row) { document.querySelectorAll('.project-row').forEach(r => { r.classList.remove('active'); r.classList.remove('highlight-flash'); }); row.scrollIntoView({ behavior: 'smooth', block: 'center' }); row.classList.add('active'); row.classList.add('highlight-flash'); setTimeout(() => row.classList.remove('highlight-flash'), 1500); } }
+window.openSourceModal = function() { document.getElementById('sourceAskModal').style.display = 'flex'; };
+window.selectSource = function(type) { pendingUploadType = type; document.getElementById('sourceAskModal').style.display = 'none'; document.getElementById('compressAskModal').style.display = 'flex'; };
+window.confirmCompression = function(compress) { useCompression = compress; document.getElementById('compressAskModal').style.display = 'none'; if (pendingUploadType === 'camera') document.getElementById('inputCamera').click(); else document.getElementById('inputAlbum').click(); };
+function initResizer() { const resizer = document.getElementById('dragMe'); const leftSide = document.getElementById('sidebar'); const container = document.querySelector('.container'); let isResizing = false; resizer.addEventListener('mousedown', initDrag); resizer.addEventListener('touchstart', initDrag, {passive: false}); function initDrag(e) { if (e.type === 'touchstart') e.preventDefault(); isResizing = true; resizer.classList.add('active'); const isDesktop = window.innerWidth > 768; document.body.style.cursor = isDesktop ? 'col-resize' : 'row-resize'; document.addEventListener('mousemove', doDrag); document.addEventListener('touchmove', doDrag, {passive: false}); document.addEventListener('mouseup', stopDrag); document.addEventListener('touchend', stopDrag); } function doDrag(e) { if (!isResizing) return; if (e.type === 'touchmove') e.preventDefault(); let clientX = e.clientX; let clientY = e.clientY; if(e.touches) { clientX = e.touches[0].clientX; clientY = e.touches[0].clientY; } const containerWidth = container.offsetWidth; const containerHeight = container.offsetHeight; const isDesktop = window.innerWidth > 768; if (isDesktop) { let newWidth = (clientX / containerWidth) * 100; if (newWidth < 15) newWidth = 15; if (newWidth > 70) newWidth = 70; leftSide.style.width = newWidth + '%'; } else { let newHeight = ((containerHeight - clientY) / containerHeight) * 100; if (newHeight < 20) newHeight = 20; if (newHeight > 80) newHeight = 80; leftSide.style.height = newHeight + '%'; } map.invalidateSize(); } function stopDrag() { isResizing = false; resizer.classList.remove('active'); document.body.style.cursor = ''; document.removeEventListener('mousemove', doDrag); document.removeEventListener('touchmove', doDrag); document.removeEventListener('mouseup', stopDrag); document.removeEventListener('touchend', stopDrag); } }
+let zoomState = { scale: 1, panning: false, pointX: 0, pointY: 0, startX: 0, startY: 0 }; const lightbox = document.getElementById('lightbox'); const lightboxImg = document.getElementById('lightboxImg'); window.showLightbox = function(src) { lightboxImg.src = src; lightbox.style.display = 'flex'; resetZoom(); }; window.closeLightbox = function() { lightbox.style.display = 'none'; }; function resetZoom() { zoomState = { scale: 1, panning: false, pointX: 0, pointY: 0, startX: 0, startY: 0 }; setTransform(); } function setTransform() { lightboxImg.style.transform = `translate(${zoomState.pointX}px, ${zoomState.pointY}px) scale(${zoomState.scale})`; } function initLightboxZoom() { lightbox.addEventListener('wheel', (e) => { e.preventDefault(); const delta = e.deltaY > 0 ? 0.9 : 1.1; const newScale = zoomState.scale * delta; if (newScale > 0.5 && newScale < 10) { zoomState.scale = newScale; setTransform(); } }); lightbox.addEventListener('mousedown', (e) => { if(e.target !== lightboxImg) return; zoomState.panning = true; zoomState.startX = e.clientX - zoomState.pointX; zoomState.startY = e.clientY - zoomState.pointY; e.preventDefault(); }); lightbox.addEventListener('mousemove', (e) => { if (!zoomState.panning) return; e.preventDefault(); zoomState.pointX = e.clientX - zoomState.startX; zoomState.pointY = e.clientY - zoomState.startY; setTransform(); }); lightbox.addEventListener('mouseup', () => { zoomState.panning = false; }); lightbox.addEventListener('mouseleave', () => { zoomState.panning = false; }); let lastTap = 0; lightbox.addEventListener('touchend', (e) => { const currentTime = new Date().getTime(); const tapLength = currentTime - lastTap; if (tapLength < 300 && tapLength > 0) { if(zoomState.scale > 1) resetZoom(); else { zoomState.scale = 2.5; setTransform(); } e.preventDefault(); } lastTap = currentTime; }); lightbox.addEventListener('dblclick', () => { if(zoomState.scale > 1) resetZoom(); else { zoomState.scale = 2.5; setTransform(); } }); let initialDistance = 0; let initialScale = 1; lightbox.addEventListener('touchstart', (e) => { if (e.touches.length === 2) { initialDistance = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY); initialScale = zoomState.scale; } else if (e.touches.length === 1) { zoomState.panning = true; zoomState.startX = e.touches[0].clientX - zoomState.pointX; zoomState.startY = e.touches[0].clientY - zoomState.pointY; } }, {passive: false}); lightbox.addEventListener('touchmove', (e) => { e.preventDefault(); if (e.touches.length === 2) { const currentDistance = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY); if (initialDistance > 0) { const diff = currentDistance / initialDistance; let newScale = initialScale * diff; if(newScale > 0.5 && newScale < 10) { zoomState.scale = newScale; setTransform(); } } } else if (e.touches.length === 1 && zoomState.panning) { zoomState.pointX = e.touches[0].clientX - zoomState.startX; zoomState.pointY = e.touches[0].clientY - zoomState.startY; setTransform(); } }, {passive: false}); lightbox.addEventListener('touchend', () => { zoomState.panning = false; if (zoomState.scale < 1) resetZoom(); }); }
+</script>
+
+</body></html>
